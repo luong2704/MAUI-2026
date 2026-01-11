@@ -1,26 +1,23 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="Example.MainPage">
+             x:Class="Example.MainPage"
+             xmlns:viewmodel="clr-namespace:Example.ViewModel"
+             x:DataType="viewmodel:MainViewModel">
 
     <Grid RowDefinitions="125,Auto,*" ColumnDefinitions=".75*, .25*" Margin="20" RowSpacing="10" ColumnSpacing="10">
         <Image Source="logo_co_vien_chu_resize.png" Background="Orange" Grid.ColumnSpan="2"></Image>
-        <Entry Grid.Row="1" Text="Add text"></Entry>
-        <Button Grid.Row="1" Grid.Column="1" Text="Add"></Button>
-        <CollectionView Grid.Row="3" Grid.ColumnSpan="2">
-            <CollectionView.ItemsSource>
-                <x:Array Type="{x:Type x:String}">
-                    <x:String>Apples</x:String>
-                    <x:String>Bananas</x:String>
-                    <x:String>Oranges</x:String>
-                </x:Array>
-            </CollectionView.ItemsSource>
+        <Entry Grid.Row="1" Text="{Binding Text}"></Entry>
+        <Button Grid.Row="1" Grid.Column="1" Text="Add" Command="{Binding AddText}"></Button>
+        <CollectionView Grid.Row="3" Grid.ColumnSpan="2" ItemsSource="{Binding Items}">
             <CollectionView.ItemTemplate>
                 <DataTemplate x:DataType="{x:Type x:String}">
                     <SwipeView>
                         <SwipeView.RightItems>
                             <SwipeItems>
-                                <SwipeItem Text="Delete" BackgroundColor="Red"></SwipeItem>
+                                <SwipeItem Text="Delete" BackgroundColor="Red" 
+                                           Command="{Binding Source={RelativeSource AncestorType={x:Type viewmodel:MainViewModel}}, Path=DeleteText}"
+                                           CommandParameter="{Binding .}"></SwipeItem>
                             </SwipeItems>
                         </SwipeView.RightItems>
                         <Grid Padding="0,5">

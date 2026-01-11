@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\huyvul\\Downloads\\Giang day 2026\\Example\\MAUI-2026\\Example\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3AE7E8D-E6A5-432A-8FEE-B0DAD887F380}|Example\\Example.csproj|c:\\users\\huyvul\\downloads\\giang day 2026\\example\\maui-2026\\example\\example\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F3AE7E8D-E6A5-432A-8FEE-B0DAD887F380}|Example\\Example.csproj|solutionrelative:example\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A0FC842C-5103-E242-CA0E-06B13ABAA9ED}|Example\\Example.csproj|c:\\users\\huyvul\\downloads\\giang day 2026\\example\\maui-2026\\example\\example\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0FC842C-5103-E242-CA0E-06B13ABAA9ED}|Example\\Example.csproj|solutionrelative:example\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3AE7E8D-E6A5-432A-8FEE-B0DAD887F380}|Example\\Example.csproj|c:\\users\\huyvul\\downloads\\giang day 2026\\example\\maui-2026\\example\\example\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3AE7E8D-E6A5-432A-8FEE-B0DAD887F380}|Example\\Example.csproj|solutionrelative:example\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A0FC842C-5103-E242-CA0E-06B13ABAA9ED}|Example\\Example.csproj|c:\\users\\huyvul\\downloads\\giang day 2026\\example\\maui-2026\\example\\example\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A0FC842C-5103-E242-CA0E-06B13ABAA9ED}|Example\\Example.csproj|solutionrelative:example\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0FC842C-5103-E242-CA0E-06B13ABAA9ED}|Example\\Example.csproj|c:\\users\\huyvul\\downloads\\giang day 2026\\example\\maui-2026\\example\\example\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0FC842C-5103-E242-CA0E-06B13ABAA9ED}|Example\\Example.csproj|solutionrelative:example\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 526,
-          "SelectedChildIndex": 33,
+          "SelectedChildIndex": 32,
           "Children": [
             {
               "$type": "Bookmark",
@@ -150,26 +154,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\huyvul\\Downloads\\Giang day 2026\\Example\\MAUI-2026\\Example\\Example\\ViewModel\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "Example\\ViewModel\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\huyvul\\Downloads\\Giang day 2026\\Example\\MAUI-2026\\Example\\Example\\ViewModel\\MainViewModel.cs",
+              "RelativeToolTip": "Example\\ViewModel\\MainViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAEwBQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T03:44:10.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\huyvul\\Downloads\\Giang day 2026\\Example\\MAUI-2026\\Example\\Example\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "Example\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\huyvul\\Downloads\\Giang day 2026\\Example\\MAUI-2026\\Example\\Example\\MainPage.xaml.cs",
               "RelativeToolTip": "Example\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-11T03:24:55.226Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\huyvul\\Downloads\\Giang day 2026\\Example\\MAUI-2026\\Example\\Example\\MainPage.xaml",
               "RelativeDocumentMoniker": "Example\\MainPage.xaml",
               "ToolTip": "C:\\Users\\huyvul\\Downloads\\Giang day 2026\\Example\\MAUI-2026\\Example\\Example\\MainPage.xaml",
               "RelativeToolTip": "Example\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAACBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-01-11T03:23:56.129Z",
               "EditorCaption": ""
